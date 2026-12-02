@@ -157,6 +157,100 @@
   .prow .pv { font-family: var(--mono); font-size: 18px; color: var(--primary); text-align: right; white-space: nowrap; }
   .prow .pa { font-size: 15px; color: var(--text-2); text-align: right; white-space: nowrap; }
   .prow.on .pk, .prow.on .pa { color: var(--text); }
+  /* December 2026 retake */
+  .todo { color: var(--warning) !important; border: 1px dashed color-mix(in srgb, var(--warning) 60%, transparent); border-radius: 6px; padding: 0 0.28em; font-family: var(--mono); }
+  .fact .n.big { font-size: 54px; }
+  .fact .d { font-size: 17px; }
+  .facts { gap: 30px; }
+  .story p { font-size: 27px; margin-bottom: 20px; }
+  .person .role { font-size: 12px; }
+  .person p { font-size: 16.5px; }
+  .stat .d { font-size: 17px; }
+  .step .sd { font-size: 17px; }
+  .step .sn { font-size: 24px; }
+  .punch { font-size: 22px; margin-top: 0; }
+  .gate { display: grid; grid-template-columns: auto 40px auto 1fr; gap: 22px; align-items: center; margin-top: 22px; padding: 22px 28px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+  .gate .n { font-family: var(--mono); font-size: 44px; color: var(--text); }
+  .gate .gwait .n { color: var(--lavender); }
+  .gate .d { font-size: 15.5px; color: var(--text-2); margin-top: 4px; }
+  .gate .garrow { font-size: 26px; color: var(--text-3); text-align: center; }
+  .gate p { font-size: 19px; line-height: 1.45; color: var(--text-2); padding-left: 26px; border-left: 1px solid var(--border-strong); }
+  .sum { display: grid; grid-template-columns: 1fr 44px 1fr 44px 1fr; align-items: stretch; }
+  .sum .op { display: flex; align-items: center; justify-content: center; font-size: 26px; color: var(--text-3); }
+  .t.m th { font-size: 12px; padding: 12px 16px; }
+  .t.m td { font-size: 18px; padding: 15px 16px; vertical-align: middle; }
+  .t.m td.k span { display: block; font-size: 13px; color: var(--text-3); font-weight: 430; margin-top: 2px; }
+  .t.m td.yes { color: var(--success); font-weight: 600; }
+  .t.m td.no { color: var(--text-3); }
+  .t.m tr.us td { background: color-mix(in srgb, var(--primary) 9%, var(--surface)); color: var(--text); border-bottom: none; font-weight: 580; }
+  .t.m tr.us td.yes { color: var(--success); }
+  .t.m tr.us td.k { color: var(--primary); font-size: 20px; }
+  .check.open li::before { background: transparent; border-color: var(--border-strong); }
+  .check.open li::after { content: ""; }
+  .todo { display: inline-block; line-height: 1.15; }
+  .legend span span { display: inline; }
+  .legend span { font-size: 16px; }
+  .big3 .stat .n { font-size: 68px; }
+  .big3 .stat .d { font-size: 19px; }
+  .big3 .card { padding: 30px 30px; }
+  .vis .step { padding: 30px 28px 26px; }
+  .vis .step .sn { font-size: 34px; margin: 12px 0 12px; }
+  .vis .step .sd { font-size: 19px; }
+  .vis .step .num { font-size: 16px; }
+  .prod .step { padding: 28px 26px 24px; }
+  .prod .step .sn { font-size: 26px; margin: 14px 0 18px; }
+  .tl.bigtl .tlk { font-size: 23px; }
+  .tl.bigtl .tlv { font-size: 23px; }
+  .tl.bigtl .tlbar { height: 18px; border-radius: 9px; }
+  .check li { font-size: 20px; margin: 10px 0; }
+  .person ul { padding-left: 18px; margin-top: 12px; }
+  .person li { font-size: 18px; line-height: 1.4; color: var(--text-2); margin: 12px 0; }
+  .person li::marker { color: var(--lavender); }
+  .person li b { color: var(--text); font-weight: 560; }
+  .person h3 { font-size: 27px; }
+  .person { padding: 28px 26px; }
+  .vs { display: grid; grid-template-columns: 1fr 80px 1fr; align-items: center; text-align: center; }
+  .vs .n { font-family: var(--mono); font-size: 84px; letter-spacing: -0.03em; color: var(--text-2); white-space: nowrap; }
+  .vs .n.now { color: var(--primary); }
+  .vs .d { font-size: 24px; color: var(--text-2); margin-top: 10px; }
+  .vs .op { font-size: 44px; color: var(--text-3); }
+  .t.m td.yes, .t.m td.no { font-size: 24px; text-align: center; }
+  .t.m th:not(:first-child) { text-align: center; }
+  .t.m td { padding: 17px 16px; }
+  .t.m.cmp td, .t.m.cmp th:not(:first-child) { text-align: left; }
+  .t.m.cmp td.hi { color: var(--text); font-weight: 560; }
+  .vis .step.on { border-color: color-mix(in srgb, var(--primary) 55%, transparent); }
+  .legend { gap: 26px; }
+  h2 .alt { color: var(--text-3); font-weight: 500; }
+  .funds { display: grid; grid-template-columns: 1.5fr 1.2fr 1fr 1fr 0.8fr; gap: 22px; margin-top: 8px; }
+  .funds b { display: block; font-family: var(--mono); font-size: 21px; font-weight: 500; color: var(--text); white-space: nowrap; }
+  .funds span { display: block; font-size: 14.5px; line-height: 1.4; color: var(--text-2); margin-top: 6px; }
+  .funds div { border-top: 2px solid var(--border-strong); padding-top: 12px; }
+  .funds div { border-top-width: 3px; }
+  .steps.flow { grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .flow .step { padding: 22px 20px 20px; }
+  .flow .step .num { font-size: 15px; }
+  .flow .step .sn { font-size: 24px; margin: 10px 0 10px; }
+  .flow .step .sd { font-size: 16px; min-height: 48px; }
+  .flow .step.on { border-color: color-mix(in srgb, var(--success) 60%, transparent); background: color-mix(in srgb, var(--success) 7%, var(--surface)); }
+  .flow .step.part { border-color: color-mix(in srgb, var(--warning) 60%, transparent); background: color-mix(in srgb, var(--warning) 6%, var(--surface)); }
+  .flow .step.part .who { color: var(--warning); border-color: color-mix(in srgb, var(--warning) 50%, transparent); }
+  .funds { margin-top: 14px; }
+  .t.m.calc th:not(:first-child), .t.m.calc td:not(:first-child) { text-align: right; font-family: var(--mono); }
+  .t.m.calc td { padding: 13px 16px; font-size: 20px; }
+  .t.m.calc th { font-size: 13px; }
+  .t.m.calc td.k { font-family: 'Aeonik', sans-serif; font-weight: 500; color: var(--text-2); }
+  .t.m.calc td:nth-child(2) { color: var(--primary); }
+  .t.m.calc td.hi { color: var(--success); }
+  .t.m.calc th.now { color: var(--primary); }
+  .t.m.calc th.goal { color: var(--success); }
+  .t.m.calc td small { color: var(--text-3); font-size: 15px; margin-left: 8px; }
+  .t.m.calc tr.sumrow td { border-bottom: 1px solid var(--border-strong); color: var(--text); font-weight: 600; }
+  .t.m.calc tr.sumrow td.k { color: var(--text); }
+  .t.m.calc tr.sumrow td:nth-child(2) { color: var(--primary); }
+  .t.m.calc tr.sumrow td.hi { color: var(--success); }
+  .flow .step.on .who { color: var(--success); border-color: color-mix(in srgb, var(--success) 50%, transparent); }
+  .legend b { font-size: 17px; }
   @media print {
     body { overflow: visible; background: var(--bg); }
     .viewport { position: static; display: block; }
@@ -169,6 +263,75 @@
 </head>
 <body>
 <div class="viewport"><div class="stage" id="stage">
+<!--
+  NUMBERS. Every figure that changes lives here. Edit a value, re-render the PDF.
+  null = not known yet: the slide shows an amber "?" in its place.
+-->
+<script id="numbers">
+window.NUMBERS = {
+  date: "December 2026",
+
+  // The ask. EUR and USD at the rate on the day the deck goes out: check before sending.
+  askMsek: 10,                   // Axel 2026-12-02: a proof round; 15 MSEK was two years with no revenue
+  // Exchange rates. Approximate on 2026-12-02 (no dated quote found): set them on the day the deck goes out.
+  // The EUR and USD figures on the cover, market and ask slides are computed from these.
+  sekPerEur: 10.9,
+  sekPerUsd: 9.7,
+  runwayMonths: 16,              // 16 months of costs plus a reserve of about one month
+  // Use of funds, % of the ask, 16 months, no revenue counted. Axel 2026-12-02: founders 80k SEK gross
+  // a month each, the solutions architect 100k gross; employer contributions 31.42% added, no pension.
+  //   Team              6.9 MSEK  founders 5.0 (3 x 80k x 1.3142 x 16), architect 1.8 (from month 3)
+  //   AI and machines   1.0 MSEK  mapping loop, coding agents (estimate), about 150k SEK of hardware
+  //   Go-to-market      0.8 MSEK  50k SEK a month (proposed)
+  //   Company           0.7 MSEK  42k SEK a month (proposed)
+  //   Reserve           0.6 MSEK  about one more month
+  // Written out in SEK. Salaries = founders 5.0 MSEK + solutions architect 1.8 MSEK, employer contributions included.
+  fundsSalaries: "6,800,000 SEK", fundsMapping: "1,000,000 SEK", fundsMarketing: "800,000 SEK", fundsOverhead: "700,000 SEK", fundsReserve: "700,000 SEK",
+  aiCostPerOrderSek: 5,          // measured 2026-12-02: median 0.47 USD over 776 built cases on dev since 13 November (replayed customers; Sonnet 5.5 architect is 69% of it). Over MCP the customer's own AI pays.
+
+  // Proof (slide 5). Paying users are projected for the end of January 2027.
+  payingUsers: null,
+  ordersDelivered: null,
+  monthlyRevenueSek: null,
+  acceptedFirstTimePct: 99,      // November deck figure
+  usersIn: 40,                   // November deck figure
+  waiting: null,                 // people who asked for an account and are not let in yet
+
+  // Team and scale (slides 3 and 6)
+  releases: 37,                  // November deck figure, releases since 29 September
+  manufacturersLive: 2,
+  ibmMapping: "14 months",
+  hpeMapping: "8 weeks",         // as of 15 November
+
+  // Market (slide 7)
+  pricePerOrderSek: 50,
+  targetPricePerOrderSek: 200,   // Axel 2026-12-02: where the price per order should go
+  perSpecialistMonthAtTargetSek: "4,400", // 22 orders a month at 200 SEK
+  breakEvenAtTargetSpecialists: 140, // 595k SEK a month of costs / about 4,300 SEK left per specialist
+  ordersPerWeek: 5,
+  ordersPerMonth: 22,            // the pricing slide computes its rows from these              // assumed for the average specialist until usage is measured
+  perSpecialistMonthSek: "1,100", // 22 orders a month at 50 SEK; token revenue left out
+  specialists: "100,000",
+  marketBnSek: "1.3",            // at today's price; not shown since the market slide leads with the full market
+  tamPerSpecialistSek: "5,000",  // Axel 2026-12-02: where a specialist's monthly spend can go with the whole sale in Oyster
+  tamBnSek: 6,                   // 100,000 x 5,000 x 12
+  distributorResellers: 400,
+  distributorStatus: "Contract in negotiation",
+
+  // Year three (slide 9). The November deck's base case was 34 MSEK a year at 2,000 SEK a specialist,
+  // about 1,400 specialists. The same 1,400 at 1,100 SEK a month is 18 MSEK; 5 to 8 times that is 90 to 150.
+  y3Specialists: "1,400",
+  y3RevenueMsek: 18,
+  valuationLowMsek: 90,
+  valuationHighMsek: 150,
+
+  // Ask milestones (slide 10): targets carried over from the November deck
+  targetSpecialists: 200,       // by month twelve
+  targetArrMsek: 5,
+  breakEvenSpecialists: 600,     // 595k SEK a month of costs / 990 SEK gross profit per specialist (22 orders x 45 SEK), sold direct
+};
+</script>
+
 <!-- 1 cover -->
 <section class="slide active">
   <div class="cover-glow"></div>
@@ -208,12 +371,13 @@
 <path d="M71.0517 18.386V4.01403H73.7199L74.0288 6.17544C74.759 4.99649 75.8825 4.01403 78.2979 4.01403H79V6.84912H77.68C74.9556 6.84912 74.1131 8.95439 74.1131 11.1719V18.386H71.0517Z" fill="#FAFAFA"/>
 </svg></div>
   <div class="grow">
-    <h1>Oyster is software that configures and quotes <span class="g">enterprise hardware</span> for IT resellers</h1>
-    <p class="sub" style="margin-top:26px;">When a company buys servers, a specialist has to pick every part so the order is valid. Oyster does it from a plain-language request. The first outside user had a valid HPE order <b>19 minutes</b> after signing up. Raising <b>6 MSEK</b> for the next twelve months.</p>
+    <h1>Oyster turns a customer's request into a server order <span class="g" style="white-space:nowrap;display:inline-block;">the manufacturer accepts</span></h1>
+    <p class="sub" style="margin-top:30px;">Raising <b><span data-n="askMsek"></span> MSEK</b> <span style="color:var(--text-3)">· <span data-n="askMeur"></span> M EUR · <span data-n="askMusd"></span> M USD</span></p>
   </div>
-  <div class="foot"><span>Axel Sundelöf · axel.sundelof@oyster.tech · October 2026</span><span>Confidential</span></div>
+  <div class="foot"><span>Axel Sundelöf · axel.sundelof@oyster.tech · <span data-n="date"></span></span><span>Confidential</span></div>
 </section>
 
+<!-- 2 team -->
 <section class="slide">
   <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -243,24 +407,23 @@
   <!-- Center dot -->
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
-  <div class="kicker">Traction</div>
-  <h2>Forty users in four weeks. The first one had a valid HPE order nineteen minutes after signing up.</h2>
+  <div class="kicker">Founders</div>
+  <h2>Three founders who have sold this hardware, shipped products and built systems</h2>
   <div class="grow">
     <div class="cols3">
-      <div class="card stat"><div class="n">40</div><div class="d">Users signed up or onboarding since the doors opened on 29 September, five countries</div></div>
-      <div class="card stat"><div class="n">19<small>min</small></div><div class="d">First outside user: signup to an order accepted by HPE's ordering tool</div></div>
-      <div class="card stat"><div class="n">99<small>%</small></div><div class="d">Of our orders are accepted by the manufacturer's ordering tool first time</div></div>
+      <div class="person"><div class="role">Knows the buyer</div><h3>Axel Sundelöf</h3>
+        <ul><li>Server specialist at <b>HPE</b>, advising large Nordic enterprises</li><li><b>Object First</b>: first employee in the Nordics, built it to 1 M EUR a quarter in 1.5 years</li><li>Built a Nordic channel of <b>160 resellers</b></li></ul></div>
+      <div class="person"><div class="role">Ships products</div><h3>Christoffer Jensen</h3>
+        <ul><li><b>Chief product officer</b> at a gaming company</li><li>Eight years of product work for <b>Scania, H&amp;M and Försäkringskassan</b></li></ul></div>
+      <div class="person"><div class="role">Builds the system</div><h3>Isak Burström</h3>
+        <ul><li><b>Fifteen years</b> full-stack, with his own studio, Rhythmic Visions</li><li>Built <b>OKOK</b>, an agentic proposal-writing platform, and <b>Arkestra</b>, a real-time visuals app for macOS</li><li>Built Oyster's <b>rules engine</b> and the machine that maps a manufacturer</li></ul></div>
     </div>
-    <div class="cols3" style="margin-top:18px;">
-      <div class="card stat"><div class="n">1<small>in 4</small></div><div class="d">Cold LinkedIn requests to specialists accepted; one in seven asked for an account within days. 60 resellers, 12 countries</div></div>
-      <div class="card stat"><div class="n">25</div><div class="d">Production releases in October, each from something a user hit</div></div>
-      <div class="card stat"><div class="n">2</div><div class="d">Manufacturers supported, IBM and HPE. Zero outside capital so far</div></div>
-    </div>
-    <div class="quote" style="margin-top:18px;font-size:18px;max-width:1100px;">"Sounds amazing, love to help." · "A tool I would build myself if I had time." · "I like the tool, and I will keep testing."<span class="by" style="margin-top:6px;">Three reseller specialists, the Netherlands and Sweden, unprompted, October 2026</span></div>
+    <p class="punch" style="margin-top:30px;">The three built Oyster to a live product <b>with no outside money</b>.</p>
   </div>
-  <div class="foot"><span></span><span class="pageno"></span></div>
+  <div class="foot"><span>Oyster AI AB, Sweden.</span><span class="pageno"></span></div>
 </section>
 
+<!-- 3 problem -->
 <section class="slide">
   <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -291,25 +454,18 @@
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
   <div class="kicker">Problem</div>
-  <h2>A server order is assembled part by part in the manufacturer's tool. Few people know how.</h2>
+  <h2>Every server order is built by hand, by a specialist most resellers do not have</h2>
   <div class="grow">
-    <div class="cols" style="grid-template-columns: 1.25fr 1fr; gap: 40px; align-items: center;">
-      <ul class="bul">
-        <li>Companies buy servers from <b>resellers</b>; resellers buy from wholesalers (<b>distributors</b>)</li>
-        <li>Each manufacturer's ordering tool (HPE: OCA, IBM: eConfig) <b>rejects any invalid combination</b></li>
-        <li>Only a <b>presales engineer</b> can drive it; each knows <b>one or two manufacturers</b>, a reseller sells <b>five</b></li>
-        <li>Deals outside those are <b>turned away</b>. A specialist costs <b>90 to 130k SEK a month</b></li>
-      </ul>
-      <div class="facts">
-        <div class="fact"><div class="n">2 hours</div><div class="d">per server order today</div></div>
-        <div class="fact"><div class="n">5 minutes</div><div class="d">with Oyster</div></div>
-      </div>
+    <div class="vs">
+      <div><div class="n">2 hours</div><div class="d">to build one order by hand</div></div>
+      <div class="op">→</div>
+      <div><div class="n now">5 minutes</div><div class="d">with Oyster</div></div>
     </div>
-    <div class="quote big" style="margin-top:28px;">"This is the future of the field. AI assist means one engineer covers roughly five vendors."<span class="by">Marius Midtskogen, senior IBM specialist at a Nordic distributor and our pilot user</span></div>
   </div>
   <div class="foot"><span></span><span class="pageno"></span></div>
 </section>
 
+<!-- 4 product -->
 <section class="slide">
   <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -340,18 +496,18 @@
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
   <div class="kicker">Product</div>
-  <h2>Describe what the customer needs. Out comes an order the manufacturer accepts.</h2>
+  <h2>How it works</h2>
   <div class="grow">
-    <div class="steps" style="grid-template-columns: repeat(3, 1fr);">
-      <div class="step"><div class="num">1 · The brief, verbatim</div><div class="sn">"A cheap server with two power supplies. iLO. Two NICs. 16 GB RAM. Windows Server 2025 Standard."</div><div class="sd">A reseller specialist's first request, 15 October. Oyster asked four questions back.</div></div>
-      <div class="step"><div class="num">2 · Oyster builds</div><div class="sn">An entry HPE server: processor, memory, two SSDs, boot drive, network card, two power supplies, Windows licence, support</div><div class="sd">25 order lines, each checked against HPE's own rules. 19 minutes from signup.</div></div>
-      <div class="step"><div class="num">3 · The verdict</div><div class="sn">Accepted by HPE's ordering tool</div><div class="sd">Twelve test requests in September: nine accepted with an HPE order reference, two correctly refused because the request could not be built, one duplicate.</div></div>
+    <div class="steps prod" style="grid-template-columns: repeat(3, 1fr);">
+      <div class="step"><div class="num">1 · The request</div><div class="sn">"A cheap server with two power supplies. Two network ports. 16 GB RAM. Windows Server 2025."</div></div>
+      <div class="step"><div class="num">2 · Oyster builds</div><div class="sn">The complete server, every part chosen</div></div>
+      <div class="step"><div class="num">3 · The verdict</div><div class="sn" style="color:var(--success)">Accepted by HPE's own ordering tool</div></div>
     </div>
-    <p class="punch" style="margin-top:28px;">The order file, the parts list, a branded quote. <b>Works in the browser, or inside Claude and ChatGPT.</b></p>
   </div>
   <div class="foot"><span></span><span class="pageno"></span></div>
 </section>
 
+<!-- 5 proof -->
 <section class="slide">
   <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -381,65 +537,25 @@
   <!-- Center dot -->
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
-  <div class="kicker">Moat</div>
-  <h2>Hard to copy: the knowledge sits in captured catalogues and rules, not in the AI model</h2>
-  <div class="grow">
-    <div class="tl">
-      <div class="tlrow"><div class="tlk">IBM</div><div class="tlbar"><i style="width:100%"></i></div><div class="tlv">14 months</div><div class="tls"><span class="chip ok">Live</span></div></div>
-      <div class="tlrow"><div class="tlk">HPE</div><div class="tlbar"><i style="width:3.5%"></i></div><div class="tlv">2 weeks</div><div class="tls"><span class="chip ok">Live</span></div></div>
-      <div class="tlrow"><div class="tlk">Huawei, xFusion, Dell, Lenovo</div><div class="tlbar"><i class="ghost" style="width:5%"></i></div><div class="tlv">weeks each</div><div class="tls"><span class="chip plan">Next</span></div></div>
-    </div>
-    <div class="cols3" style="margin-top:24px;">
-      <div class="card"><div class="cl acc">Captured catalogues</div><p><b>135 HPE chassis, 110,000 option codes, nine IBM Power machine types</b>, read from the manufacturers' own tools, not from documents.</p></div>
-      <div class="card"><div class="cl acc">Verified rules</div><p><b>4,800 vendor rules</b>, each proven in the manufacturer's tool before it ships. A rule without a proof never reaches production.</p></div>
-      <div class="card"><div class="cl acc">Every deal adds rules</div><p>Built with working specialists, deal by deal. <b>25 releases in October</b> came from gaps users found.</p></div>
-    </div>
-    <p class="punch" style="margin-top:22px;">When a better AI model comes out, nothing changes: <b>the model only picks from options we captured; our code writes the part numbers.</b></p>
-  </div>
-  <div class="foot"><span></span><span class="pageno"></span></div>
-</section>
-
-<section class="slide">
-  <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <defs>
-    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#B383C9;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#D9D9D9;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#8ACEFE;stop-opacity:1" />
-    </linearGradient>
-  </defs>
-  
-  <!-- Outer diamond -->
-  <path d="M 128 40 L 216 128 L 128 216 L 40 128 Z" 
-        fill="none" 
-        stroke="url(#gradient)" 
-        stroke-width="12" 
-        stroke-linecap="round" 
-        stroke-linejoin="round"/>
-  
-  <!-- Inner diamond -->
-  <path d="M 128 60 L 196 128 L 128 196 L 60 128 Z" 
-        fill="none" 
-        stroke="url(#gradient)" 
-        stroke-width="12" 
-        stroke-linecap="round" 
-        stroke-linejoin="round"/>
-  
-  <!-- Center dot -->
-  <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
-</svg><span>Oyster</span></div>
-  <div class="kicker">Why now</div>
-  <h2>Three things changed in 2026</h2>
+  <div class="kicker">Proof</div>
+  <h2>Resellers pay for it, and more are waiting to get in</h2>
   <div class="grow">
     <div class="cols3">
-      <div class="card"><div class="cl acc">Channel</div><h3>IBM is cutting to two wholesalers in the Nordics. Resellers lose the specialists they used to borrow.</h3></div>
-      <div class="card"><div class="cl acc">Technology</div><h3>Reading a manufacturer's full catalogue and rules went from years to weeks.</h3></div>
-      <div class="card"><div class="cl acc">Category</div><h3>US resellers already pay 49k USD a year for a bespoke version.</h3></div>
+      <div class="card stat"><div class="n" data-n="payingUsers"></div><div class="d">Paying users</div></div>
+      <div class="card stat"><div class="n" data-n="ordersDelivered"></div><div class="d">Orders delivered</div></div>
+      <div class="card stat"><div class="n"><span data-n="acceptedFirstTimePct"></span><small>%</small></div><div class="d">Accepted by the manufacturer's tool first time</div></div>
+    </div>
+    <div class="gate">
+      <div class="gin"><div class="n" data-n="usersIn"></div><div class="d">users let in so far</div></div>
+      <div class="garrow">←</div>
+      <div class="gwait"><div class="n" data-n="waiting"></div><div class="d">waiting for an account</div></div>
+      <p>We let users in group by group, so every order holds. The door opens wider with each manufacturer.</p>
     </div>
   </div>
   <div class="foot"><span></span><span class="pageno"></span></div>
 </section>
 
+<!-- 6 scale -->
 <section class="slide">
   <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -469,27 +585,19 @@
   <!-- Center dot -->
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
-  <div class="kicker">Business model</div>
-  <h2>Per order is the entry. Capture a manufacturer once, sell it to every reseller that carries it.</h2>
+  <div class="kicker">Scale</div>
+  <h2>A manufacturer is mapped once, by a machine, then sold to every reseller that carries it</h2>
   <div class="grow">
-    <div class="card" style="padding:20px 24px 18px;">
-      <div class="cl acc">The same server, two ways</div>
-      <div class="tl" style="gap:12px;">
-        <div class="tlrow" style="grid-template-columns: 240px 1fr 200px 220px;"><div class="tlk">A specialist by hand</div><div class="tlbar"><i class="ghost" style="width:100%"></i></div><div class="tlv">170 to 345 SEK</div><div class="tls" style="font-size:14px;color:var(--text-2);">15 to 30 minutes at 110k SEK a month</div></div>
-        <div class="tlrow" style="grid-template-columns: 240px 1fr 200px 220px;"><div class="tlk">Oyster</div><div class="tlbar"><i style="width:14.5%"></i></div><div class="tlv">50 SEK</div><div class="tls"><span class="chip ok">71 to 86% lower cost with Oyster</span></div></div>
-      </div>
+    <div class="tl bigtl" style="gap:30px;">
+      <div class="tlrow" style="grid-template-columns:360px 1fr 170px 120px;"><div class="tlk">IBM, mapped by hand</div><div class="tlbar"><i style="width:100%"></i></div><div class="tlv" data-n="ibmMapping"></div><div class="tls"><span class="chip ok">Live</span></div></div>
+      <div class="tlrow" style="grid-template-columns:360px 1fr 170px 120px;"><div class="tlk">HPE servers, by the machine</div><div class="tlbar"><i style="width:13%"></i></div><div class="tlv" data-n="hpeMapping"></div><div class="tls"><span class="chip ok">Live</span></div></div>
+      <div class="tlrow" style="grid-template-columns:360px 1fr 170px 120px;"><div class="tlk">Dell and Lenovo</div><div class="tlbar"><i class="ghost" style="width:20%"></i></div><div class="tlv" style="color:var(--text-2)">months each</div><div class="tls"><span class="chip plan">This round</span></div></div>
     </div>
-    <div class="cols4" style="margin-top:18px;">
-      <div class="card stat"><div class="n">50<small>SEK / order</small></div><div class="d">Charged only when a valid order is delivered</div></div>
-      <div class="card stat"><div class="n">10<small>SEK / revision</small></div><div class="d">Design change on the same chassis, up to three times</div></div>
-      <div class="card stat"><div class="n">~90<small>%</small></div><div class="d">Gross margin on an order; 30% on the conversation</div></div>
-      <div class="card stat"><div class="n">25<small>%</small></div><div class="d">To the wholesaler that co-sells</div></div>
-    </div>
-    <p class="punch" style="margin-top:20px;">Two orders free at signup, then card top-ups from 100 SEK. Two orders a day is about <b>2,000 SEK a month</b>, a seat price a buyer recognises, with no procurement cycle. The deal layer on the next slide is where revenue per reseller grows.</p>
   </div>
   <div class="foot"><span></span><span class="pageno"></span></div>
 </section>
 
+<!-- 7 market -->
 <section class="slide">
   <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -519,19 +627,21 @@
   <!-- Center dot -->
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
-  <div class="kicker">Where this goes</div>
-  <h2>The deal in the channel has no system of record. We hold the hardest piece.</h2>
+  <div class="kicker">Market</div>
+  <h2>A market of <span data-n="tamBnSek"></span> bn SEK a year <span class="alt">· <span data-n="tamMeur"></span> M EUR · <span data-n="tamMusd"></span> M USD</span></h2>
   <div class="grow">
-    <div class="steps" style="grid-template-columns: repeat(3, 1fr);">
-      <div class="step"><div class="num">Now · The configuration</div><div class="sn">An order the manufacturer accepts</div><div class="sd">50 SEK an order, about 2,000 SEK a month per active specialist. 100,000 of them in Europe and the US.</div><div class="who">Live</div></div>
-      <div class="step"><div class="num">Next · The deal file</div><div class="sn">Re-price when a part is discontinued. Convert a rival's parts list to the brands you sell. Quote and order in one place.</div><div class="sd">Priced per reseller, not per order. The request, the configuration, the quote and the renewal in one record, three years long.</div><div class="who">Built on what is live</div></div>
-      <div class="step"><div class="num">Then · The channel</div><div class="sn">A share of the hardware that flows through, distributors first</div><div class="sd">Our pilot distributor moves 1.9 bn SEK a year. One percent of that is 19 MSEK, from one of several hundred distributors in Europe.</div><div class="who">The business</div></div>
+    <div class="sum big3" style="grid-template-columns: 1fr 44px 1fr 44px 1fr;">
+      <div class="card stat"><div class="n" data-n="specialists"></div><div class="d">specialists in Europe and the US</div></div>
+      <div class="op">×</div>
+      <div class="card stat"><div class="n"><span data-n="tamPerSpecialistSek"></span><small>SEK</small></div><div class="d">a month each, with the whole sale in Oyster</div></div>
+      <div class="op">=</div>
+      <div class="card stat"><div class="n"><span data-n="tamBnSek"></span><small>bn SEK</small></div><div class="d">a year · <span data-n="tamMeur"></span> M EUR · <span data-n="tamMusd"></span> M USD</div></div>
     </div>
-    <p class="punch" style="margin-top:26px;">Every step uses the same machinery: captured catalogues and verified rules. <b>The configuration is the wedge; the deal file is the product; the channel is the market.</b></p>
   </div>
-  <div class="foot"><span>Engineer counts: Europe our estimate from headcount and channel benchmarks; US from BLS, 51,600 sales engineers in 2025.</span><span class="pageno"></span></div>
+  <div class="foot"><span><span data-n="tamPerSpecialistSek"></span> SEK is about 5% of what a specialist costs a reseller a month. Specialists: our estimate for Europe; BLS for the US.</span><span class="pageno"></span></div>
 </section>
 
+<!-- 7b pricing -->
 <section class="slide">
   <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -561,28 +671,24 @@
   <!-- Center dot -->
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
-  <div class="kicker">Distribution</div>
-  <h2>A Nordic distributor runs the pilot. A three-year contract is in negotiation, to sign before year end.</h2>
+  <div class="kicker">Pricing</div>
+  <h2>Unit economics, per order and per specialist</h2>
   <div class="grow">
-    <div class="cols" style="grid-template-columns: 1fr 1.15fr; gap: 22px;">
-      <div class="card" style="border-color: color-mix(in srgb, var(--warning) 45%, transparent);">
-        <div class="cl" style="color: var(--warning);">In negotiation · three years · target: signed by year end</div>
-        <div class="kv"><span>Adding a manufacturer</span><b>300,000 SEK</b></div>
-        <div class="kv"><span>Monthly minimum, years 1 to 3</span><b>40k → 60k → 80k SEK</b></div>
-        <div class="kv"><span>Unit</span><b>50 SEK per order</b></div>
-        <div class="kv"><span>Co-selling</span><b>25% to the distributor</b></div>
-        <div class="kv total"><span>Proposed value</span><b>2.5 MSEK</b></div>
-      </div>
-      <div class="chain" style="grid-template-columns: 1fr 34px 1fr; align-content: center;">
-        <div class="node hub"><div class="nl">The distributor</div><div class="nd">Nordic, 1.9 bn SEK, nine countries. Built the IBM side with us since June.</div></div>
-        <div class="arrow">→</div>
-        <div class="node"><div class="nl">400 resellers</div><div class="nd">Already buy from the distributor. Pay per order, about 2,000 SEK a month per active specialist.</div></div>
-      </div>
-    </div>
+    <table class="t m calc">
+      <tr><th></th><th class="now">Today</th><th class="goal">Goal, year 3</th></tr>
+      <tr><td class="k">Price per order</td><td><span data-n="pricePerOrderSek"></span> SEK</td><td class="hi"><span data-n="targetPricePerOrderSek"></span> SEK</td></tr>
+      <tr><td class="k">Cost of goods sold: AI, per order</td><td><span data-n="aiCostPerOrderSek"></span> SEK</td><td class="hi"><span data-n="aiCostPerOrderSek"></span> SEK</td></tr>
+      <tr class="sumrow"><td class="k">Gross profit per order</td><td><span data-n="keepToday"></span> SEK <small><span data-n="marginToday"></span>%</small></td><td class="hi"><span data-n="keepTarget"></span> SEK <small><span data-n="marginTarget"></span>%</small></td></tr>
+      <tr><td class="k">Orders per specialist</td><td><span data-n="ordersPerWeek"></span> a week, <span data-n="ordersPerMonth"></span> a month</td><td class="hi"><span data-n="ordersPerWeek"></span> a week, <span data-n="ordersPerMonth"></span> a month</td></tr>
+      <tr><td class="k">Revenue per specialist, a month</td><td><span data-n="monthToday"></span> SEK</td><td class="hi"><span data-n="monthTarget"></span> SEK</td></tr>
+      <tr class="sumrow"><td class="k">Revenue per specialist, a year</td><td><span data-n="yearToday"></span> SEK</td><td class="hi"><span data-n="yearTarget"></span> SEK</td></tr>
+    </table>
+    <p class="punch" style="margin-top:24px;">The platform comes on top: more services across the whole sale, at higher prices.</p>
   </div>
-  <div class="foot"><span>Non-exclusive.</span><span class="pageno"></span></div>
+  <div class="foot"><span><span data-n="breakEvenSpecialists"></span> specialists cover our costs today; <span data-n="breakEvenAtTargetSpecialists"></span> at the year-3 price. By hand the same order costs a reseller 170 to 345 SEK.</span><span class="pageno"></span></div>
 </section>
 
+<!-- 8 competition -->
 <section class="slide">
   <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -613,22 +719,21 @@
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
   <div class="kicker">Competition</div>
-  <h2>Nobody checks orders across manufacturers, and the catalogue alone does not get you there</h2>
+  <h2>Nobody else delivers an order the manufacturer's tool accepts, across manufacturers</h2>
   <div class="grow">
-    <table class="t">
-      <thead><tr><th>Who</th><th>What they have</th><th>What they lack</th></tr></thead>
-      <tbody>
-        <tr><td class="k">Manufacturers' own tools</td><td>Authoritative, one brand each</td><td>A specialist to drive them. Never check a rival's parts</td></tr>
-        <tr><td class="k">Generic quoting software</td><td>Pricing and quoting for anything</td><td>Hardware rules. Will quote parts that do not fit together</td></tr>
-        <tr><td class="k">Bespoke AI builds, US</td><td>One reseller, one catalogue, 49k USD a year</td><td>Multi-vendor. Every new customer is a rebuild</td></tr>
-        <tr><td class="k">Wholesalers' specialist desks</td><td>People working in the manufacturers' tools by hand</td><td>Bandwidth. No tooling of their own, and cut wherever a manufacturer consolidates its wholesalers</td></tr>
-      </tbody>
+    <table class="t m">
+      <tr><th></th><th>Plain request</th><th>Manufacturer accepts it</th><th>Several manufacturers</th></tr>
+      <tr><td class="k">Manufacturers' own tools</td><td class="no">–</td><td class="yes">✓</td><td class="no">–</td></tr>
+      <tr><td class="k">Distributors' AI</td><td class="yes">✓</td><td class="no">–</td><td class="yes">✓</td></tr>
+      <tr><td class="k">Custom builds for one reseller</td><td class="yes">✓</td><td class="no">–</td><td class="no">–</td></tr>
+      <tr><td class="k">AI for industrial manufacturers</td><td class="yes">✓</td><td class="no">–</td><td class="no">–</td></tr>
+      <tr class="us"><td class="k">Oyster</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
     </table>
-    <p class="punch" style="margin-top:22px;">Our rules come from working specialists, captured deal by deal. <b>The catalogue is the raw material; the expertise is the product.</b></p>
   </div>
-  <div class="foot"><span></span><span class="pageno"></span></div>
+  <div class="foot"><span>Our search of six areas, 30 November 2026.</span><span class="pageno"></span></div>
 </section>
 
+<!-- 9 vision -->
 <section class="slide">
   <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -658,18 +763,67 @@
   <!-- Center dot -->
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
-  <div class="kicker">Team</div>
-  <h2>Ten years selling this hardware, ten years shipping products, fifteen years building systems</h2>
+  <div class="kicker">Vision</div>
+  <h2>We start with the configuration, then take everything in a hardware sale except the negotiation</h2>
   <div class="grow">
-    <div class="cols3">
-      <div class="person"><div class="role">Founder · sales, architecture</div><h3>Axel Sundelöf</h3><p>Runs Object First's Nordic organisation today: <b>zero to 1 MUSD a quarter with a five-person team</b>. Before that, data centre sales and solution architecture at HPE and NetApp. Sells Oyster.</p></div>
-      <div class="person"><div class="role">Founder · product</div><h3>Christoffer Jensen</h3><p>Most recently CPO at a gaming company; before that eight years of product for <b>Scania, H&amp;M, Försäkringskassan, MediCarrier and Carium</b>.</p></div>
-      <div class="person"><div class="role">Founder · engineering</div><h3>Isak Burström</h3><p>Fifteen years full-stack, runs his own development agency, AI integration and system architecture. Owns the rules engine and the validation.</p></div>
+    <div class="steps flow">
+      <div class="step part"><div class="num">1</div><div class="sn">Read the request</div><div class="sd">RFPs and tenders today. Emails next.</div><div class="who">Partly live</div></div>
+      <div class="step on"><div class="num">2</div><div class="sn">Check what fits</div><div class="sd">What we can meet, and what we cannot</div><div class="who">Live today</div></div>
+      <div class="step on"><div class="num">3</div><div class="sn">Configure</div><div class="sd">An order the manufacturer accepts</div><div class="who">Live today</div></div>
+      <div class="step"><div class="num">4</div><div class="sn">Price and quote</div><div class="sd">Re-priced when parts change</div><div class="who">Next</div></div>
+      <div class="step"><div class="num">5</div><div class="sn">Write the bid</div><div class="sd">The documents the customer asked for</div><div class="who">Next</div></div>
     </div>
+    <p class="punch" style="margin-top:36px;">The seller keeps one job: <b>negotiating with the customer</b>.</p>
   </div>
-  <div class="foot"><span>Oyster AI AB, Sweden.</span><span class="pageno"></span></div>
+  <div class="foot"><span></span><span class="pageno"></span></div>
 </section>
 
+<!-- 10 comparable -->
+<section class="slide">
+  <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#B383C9;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#D9D9D9;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8ACEFE;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer diamond -->
+  <path d="M 128 40 L 216 128 L 128 216 L 40 128 Z" 
+        fill="none" 
+        stroke="url(#gradient)" 
+        stroke-width="12" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+  
+  <!-- Inner diamond -->
+  <path d="M 128 60 L 196 128 L 128 196 L 60 128 Z" 
+        fill="none" 
+        stroke="url(#gradient)" 
+        stroke-width="12" 
+        stroke-linecap="round" 
+        stroke-linejoin="round"/>
+  
+  <!-- Center dot -->
+  <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
+</svg><span>Oyster</span></div>
+  <div class="kicker">Comparable</div>
+  <h2>Atira raised 17.5 MUSD to do this for industrial manufacturers</h2>
+  <div class="grow">
+    <table class="t m cmp">
+      <tr><th></th><th>Atira</th><th>Oyster</th></tr>
+      <tr><td class="k">Sells to</td><td>Industrial manufacturers</td><td class="hi">IT resellers</td></tr>
+      <tr><td class="k">Customers</td><td>About 15</td><td class="hi"><span data-n="payingUsers"></span> paying, <span data-n="waiting"></span> waiting</td></tr>
+      <tr><td class="k">Proof an order is right</td><td>The customer's engineers approve it</td><td class="hi">The manufacturer's own tool accepts it</td></tr>
+      <tr><td class="k">Raised</td><td>17.5 MUSD, led by Accel</td><td class="hi">Raising <span data-n="askMsek"></span> MSEK</td></tr>
+    </table>
+    <p class="punch" style="margin-top:30px;">Nobody does this for IT hardware.</p>
+  </div>
+  <div class="foot"><span>Atira: announced 3 September 2026.</span><span class="pageno"></span></div>
+</section>
+
+<!-- 11 ask -->
 <section class="slide">
   <div class="brand"><svg width="16" height="16" viewBox="0 0 256 256" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
@@ -700,52 +854,61 @@
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
   <div class="kicker">The ask</div>
-  <h2>6 MSEK funds the next twelve months</h2>
+  <h2><span data-n="askMsek"></span> MSEK to prove that Oyster scales. The next round is for go-to-market.</h2>
   <div class="grow">
-    <div class="cols" style="grid-template-columns: 1.15fr 1fr; gap: 22px;">
-      <div class="card" style="padding-bottom:16px;">
-        <div class="cl acc">Exit ARR, MSEK</div>
-        <svg viewBox="0 0 520 210" width="100%" style="display:block" role="img" aria-label="ARR by year, base and ambitious case">
-          <defs><linearGradient id="nac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#B383C9"/><stop offset="0.5" stop-color="#D9D9D9"/><stop offset="1" stop-color="#8ACEFE"/></linearGradient></defs>
-          <g fill="none" stroke="#3F3F46" stroke-width="1"><line x1="40" y1="180" x2="510" y2="180"/></g>
-          <rect x="70" y="161" width="52" height="19" fill="#3F3F46"/>
-          <rect x="230" y="111" width="52" height="69" fill="#3F3F46"/>
-          <rect x="390" y="20" width="52" height="160" fill="#3F3F46"/>
-          <rect x="128" y="168" width="52" height="12" fill="url(#nac)"/>
-          <rect x="288" y="134" width="52" height="46" fill="url(#nac)"/>
-          <rect x="448" y="89" width="52" height="91" fill="url(#nac)"/>
-          <g font-family="Geist Mono, Menlo, monospace" font-size="15" fill="#FAFAFA">
-            <text x="154" y="160" text-anchor="middle">4.6</text><text x="314" y="126" text-anchor="middle">17</text><text x="474" y="81" text-anchor="middle">34</text>
-          </g>
-          <g font-family="Geist Mono, Menlo, monospace" font-size="15" fill="#A1A1AA">
-            <text x="96" y="156" text-anchor="middle">7</text><text x="256" y="103" text-anchor="middle">26</text><text x="416" y="12" text-anchor="middle">60</text>
-          </g>
-          <g font-family="Aeonik, system-ui, sans-serif" font-size="14" fill="#71717A">
-            <text x="125" y="202" text-anchor="middle">Year 1</text><text x="285" y="202" text-anchor="middle">Year 2</text><text x="445" y="202" text-anchor="middle">Year 3</text>
-          </g>
-        </svg>
-        <div class="legend" style="margin-top:6px;"><span><i style="background:linear-gradient(135deg,#B383C9,#8ACEFE)"></i>Base</span><span><i style="background:#3F3F46"></i>Ambitious</span></div>
-      </div>
-      <div style="display:flex;flex-direction:column;gap:14px;">
-        <div class="card"><div class="cl">Twelve-month milestones</div>
-          <ul class="check" style="margin:0;">
-            <li style="font-size:16px;margin:8px 0;"><b>Three founders full time</b> from the first month of the round</li>
-            <li style="font-size:16px;margin:8px 0;"><b>Distributor contract signed</b> and selling, by year end</li>
-            <li style="font-size:16px;margin:8px 0;"><b>Two more manufacturers supported</b>, weeks each on the HPE machinery</li>
-            <li style="font-size:16px;margin:8px 0;"><b>200 active specialists</b>, about 5 MSEK ARR, the base for the next round. Break-even at 1,000, Y3 Q2</li>
-          </ul></div>
-        <div class="card"><div class="cl">Use of funds, 12 months</div>
-          <div class="bar" style="margin:10px 0 8px"><i style="width:51%;background:#B383C9"></i><i style="width:31%;background:#8ACEFE"></i><i style="width:13%;background:#3F3F46"></i><i style="width:5%;background:#71717A"></i></div>
-          <div class="legend"><span><i style="background:#B383C9"></i>Hires <b>51%</b></span><span><i style="background:#8ACEFE"></i>Founders <b>31%</b></span><span><i style="background:#3F3F46"></i>Overhead <b>13%</b></span><span><i style="background:#71717A"></i>Inference <b>5%</b></span></div>
-        </div>
-        <div class="card"><p>Vertical SaaS sold at 7 to 8.5 times revenue in 2025. At 5 to 8 times: <b>170 to 270 MSEK</b> base, 300 to 480 ambitious.</p></div>
+    <div class="cols3" style="grid-template-columns: 1fr 1fr; align-items: stretch;">
+      <div class="card"><div class="cl">Already proven</div>
+        <ul class="check" style="margin:0;">
+          <li>The manufacturer's tool <b>accepts our orders</b></li>
+          <li>A second manufacturer mapped <b>by machine</b></li>
+          <li><b><span data-n="payingUsers"></span> paying users</b></li>
+        </ul></div>
+      <div class="card"><div class="cl acc">This round proves</div>
+        <ul class="check open" style="margin:0;">
+          <li><b>Adding a manufacturer is repeatable</b>: Dell and Lenovo live</li>
+          <li><b>Specialists pay and stay</b>: <span data-n="targetSpecialists"></span> paying, <span data-n="ordersPerWeek"></span> orders a week</li>
+          <li><b>What a specialist costs to win</b>, measured</li>
+          <li><b>Revenue per reseller grows</b> beyond per-order</li>
+        </ul></div>
+    </div>
+    <div class="card" style="margin-top:18px;"><div class="cl" style="display:flex;justify-content:space-between;align-items:baseline;"><span>Use of funds · <span data-n="runwayMonths"></span> months</span><span style="font-size:17px;letter-spacing:0;text-transform:none;color:var(--text);font-family:var(--mono);"><span data-n="askMsek"></span> MSEK · <span data-n="askMeur"></span> M EUR · <span data-n="askMusd"></span> M USD</span></div>
+      <div class="funds">
+        <div style="border-top-color:#B383C9"><b data-n="fundsSalaries"></b><span>Salaries: three founders and a solutions architect</span></div>
+        <div style="border-top-color:#8ACEFE"><b data-n="fundsMapping"></b><span>AI and the machines that map manufacturers</span></div>
+        <div style="border-top-color:#34d399"><b data-n="fundsMarketing"></b><span>Marketing, events and travel</span></div>
+        <div style="border-top-color:#fbbf24"><b data-n="fundsOverhead"></b><span>Accounting, legal, insurance and tools</span></div>
+        <div style="border-top-color:#A1A1AA"><b data-n="fundsReserve"></b><span>Reserve</span></div>
       </div>
     </div>
   </div>
-  <div class="foot"><span>Convertible or priced, lead wanted. Base case needs no second round after break-even.</span><span class="pageno"></span></div>
+  <div class="foot"><span>No revenue counted in the <span data-n="runwayMonths"></span> months. Team: three founders full time and one hire, a solutions architect.</span><span class="pageno"></span></div>
 </section>
 
 </div></div>
+<script>
+(function () {
+  var N = window.NUMBERS || {};
+  var fmt = function (n) { return Math.round(n).toLocaleString('en-US'); };
+  N.keepToday = N.pricePerOrderSek - N.aiCostPerOrderSek;
+  N.keepTarget = N.targetPricePerOrderSek - N.aiCostPerOrderSek;
+  N.marginToday = Math.round(N.keepToday / N.pricePerOrderSek * 100);
+  N.marginTarget = Math.round(N.keepTarget / N.targetPricePerOrderSek * 100);
+  N.monthToday = fmt(N.pricePerOrderSek * N.ordersPerMonth);
+  N.monthTarget = fmt(N.targetPricePerOrderSek * N.ordersPerMonth);
+  N.yearToday = fmt(N.pricePerOrderSek * N.ordersPerMonth * 12);
+  N.yearTarget = fmt(N.targetPricePerOrderSek * N.ordersPerMonth * 12);
+  N.askMeur = (N.askMsek / N.sekPerEur).toFixed(1);
+  N.askMusd = (N.askMsek / N.sekPerUsd).toFixed(1);
+  N.tamMeur = Math.round(N.tamBnSek * 1000 / N.sekPerEur / 10) * 10;
+  N.tamMusd = Math.round(N.tamBnSek * 1000 / N.sekPerUsd / 10) * 10;
+  document.querySelectorAll('[data-n]').forEach(function (el) {
+    var v = N[el.getAttribute('data-n')];
+    if (v === null || v === undefined || v === '') { el.textContent = '?'; el.classList.add('todo'); el.title = el.getAttribute('data-n'); }
+    else el.textContent = v;
+  });
+  document.querySelectorAll('[data-w]').forEach(function (el) { el.style.width = (parseFloat(String(N[el.getAttribute('data-w')] || 0).replace(/,/g, '')) / (N.askMsek * 1e6) * 100) + '%'; });
+})();
+</script>
 <div class="nav"><button id="prev" aria-label="Previous">‹</button><span class="counter" id="counter">1 / 1</span><button id="next" aria-label="Next">›</button></div>
 <script>
 (function () {
