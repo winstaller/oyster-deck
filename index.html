@@ -272,7 +272,8 @@ window.NUMBERS = {
   date: "December 2026",
 
   // The ask. EUR and USD at the rate on the day the deck goes out: check before sending.
-  askMsek: 12,                   // Axel 2026-12-03: 10 MSEK plus office, pension for the architect, the round's legal costs, a security test and US entry
+  askMsek: 12, askMaxMsek: 15, runwayAtMaxMonths: 20, // Axel 2026-12-03: a stated ceiling; the extra 3 MSEK is about four months at about 700k SEK a month
+                                                   // Axel 2026-12-03: 10 MSEK plus office, pension for the architect, the round's legal costs, a security test and US entry
   // Exchange rates. Approximate on 2026-12-02 (no dated quote found): set them on the day the deck goes out.
   // The EUR and USD figures on the cover, market and ask slides are computed from these.
   sekPerEur: 10.9,
@@ -288,8 +289,10 @@ window.NUMBERS = {
   // Written out in SEK. Salaries = founders 5.0 MSEK + solutions architect 1.8 MSEK, employer contributions included.
   // 2026-12-03, estimates, not quotes: salaries + the architect's pension (about 80k); AI and mapping machines + four computers (120k);
   // overhead 700k + coworking for four (320k) + the round's legal costs (200k) + a security test (150k);
+  // 2026-12-03, Axel: Claude Ultra for the three founders (200 USD a month each) and Claude Max for the architect (100 USD):
+  // 700 USD a month, about 110k SEK over 16 months, in the overhead line under tools; taken from the reserve, the ask unchanged.
   // US: Delaware company, filings, contracts, insurance, trademark (about 0.6 MSEK) and travel (about 0.4 MSEK).
-  fundsSalaries: "6,900,000 SEK", fundsMapping: "1,100,000 SEK", fundsMarketing: "800,000 SEK", fundsOverhead: "1,400,000 SEK", fundsUs: "1,000,000 SEK", fundsReserve: "800,000 SEK",
+  fundsSalaries: "6,900,000 SEK", fundsMapping: "1,100,000 SEK", fundsMarketing: "800,000 SEK", fundsOverhead: "1,500,000 SEK", fundsUs: "1,000,000 SEK", fundsReserve: "700,000 SEK",
   aiCostPerOrderSek: 5,          // measured 2026-12-02: median 0.47 USD over 776 built cases on dev since 13 November (replayed customers; Sonnet 5.5 architect is 69% of it). Over MCP the customer's own AI pays.
 
   // Proof (slide 5). Paying users are projected for the end of January 2027.
@@ -872,7 +875,7 @@ window.NUMBERS = {
         </ul></div>
       <div class="card"><div class="cl acc">This round proves</div>
         <ul class="check open" style="margin:0;">
-          <li><b>Adding a manufacturer is repeatable</b>: Dell, Lenovo</li>
+          <li><b>Adding a manufacturer repeats</b>: Dell, Lenovo</li>
           <li><b>Users pay and stay</b>: <span data-n="targetSpecialists"></span> paying, <span data-n="ordersPerWeek"></span> orders a week</li>
           <li><b>What a user costs to win</b>, measured</li>
           <li><b>Revenue per reseller grows</b> beyond per-order</li>
@@ -888,6 +891,7 @@ window.NUMBERS = {
         <div style="border-top-color:#f472b6"><b data-n="fundsUs"></b><span>US entry: company, legal, insurance and travel</span></div>
         <div style="border-top-color:#A1A1AA"><b data-n="fundsReserve"></b><span>Reserve</span></div>
       </div>
+      <p style="margin-top:14px;font-size:15px;color:var(--text-2);">We can take up to <b style="color:var(--text);font-weight:560;"><span data-n="askMaxMsek"></span> MSEK</b>, for <span data-n="runwayAtMaxMonths"></span> months of runway.</p>
     </div>
   </div>
   <div class="foot"><span></span><span class="pageno"></span></div>
