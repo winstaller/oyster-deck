@@ -222,9 +222,9 @@
   .vis .step.on { border-color: color-mix(in srgb, var(--primary) 55%, transparent); }
   .legend { gap: 26px; }
   h2 .alt { color: var(--text-3); font-weight: 500; }
-  .funds { display: grid; grid-template-columns: 1.5fr 1.2fr 1fr 1fr 0.8fr; gap: 22px; margin-top: 8px; }
-  .funds b { display: block; font-family: var(--mono); font-size: 21px; font-weight: 500; color: var(--text); white-space: nowrap; }
-  .funds span { display: block; font-size: 14.5px; line-height: 1.4; color: var(--text-2); margin-top: 6px; }
+  .funds { display: grid; grid-template-columns: 1.25fr 1.15fr 1fr 1.2fr 1.15fr 0.8fr; gap: 18px; margin-top: 8px; }
+  .funds b { display: block; font-family: var(--mono); font-size: 18px; font-weight: 500; color: var(--text); white-space: nowrap; }
+  .funds span { display: block; font-size: 13.5px; line-height: 1.4; color: var(--text-2); margin-top: 6px; }
   .funds div { border-top: 2px solid var(--border-strong); padding-top: 12px; }
   .funds div { border-top-width: 3px; }
   .steps.flow { grid-template-columns: repeat(5, 1fr); gap: 14px; }
@@ -272,7 +272,7 @@ window.NUMBERS = {
   date: "December 2026",
 
   // The ask. EUR and USD at the rate on the day the deck goes out: check before sending.
-  askMsek: 10,                   // Axel 2026-12-02: a proof round; 15 MSEK was two years with no revenue
+  askMsek: 12,                   // Axel 2026-12-03: 10 MSEK plus office, pension for the architect, the round's legal costs, a security test and US entry
   // Exchange rates. Approximate on 2026-12-02 (no dated quote found): set them on the day the deck goes out.
   // The EUR and USD figures on the cover, market and ask slides are computed from these.
   sekPerEur: 10.9,
@@ -286,7 +286,10 @@ window.NUMBERS = {
   //   Company           0.7 MSEK  42k SEK a month (proposed)
   //   Reserve           0.6 MSEK  about one more month
   // Written out in SEK. Salaries = founders 5.0 MSEK + solutions architect 1.8 MSEK, employer contributions included.
-  fundsSalaries: "6,800,000 SEK", fundsMapping: "1,000,000 SEK", fundsMarketing: "800,000 SEK", fundsOverhead: "700,000 SEK", fundsReserve: "700,000 SEK",
+  // 2026-12-03, estimates, not quotes: salaries + the architect's pension (about 80k); AI and mapping machines + four computers (120k);
+  // overhead 700k + coworking for four (320k) + the round's legal costs (200k) + a security test (150k);
+  // US: Delaware company, filings, contracts, insurance, trademark (about 0.6 MSEK) and travel (about 0.4 MSEK).
+  fundsSalaries: "6,900,000 SEK", fundsMapping: "1,100,000 SEK", fundsMarketing: "800,000 SEK", fundsOverhead: "1,400,000 SEK", fundsUs: "1,000,000 SEK", fundsReserve: "800,000 SEK",
   aiCostPerOrderSek: 5,          // measured 2026-12-02: median 0.47 USD over 776 built cases on dev since 13 November (replayed customers; Sonnet 5.5 architect is 69% of it). Over MCP the customer's own AI pays.
 
   // Proof (slide 5). Paying users are projected for the end of January 2027.
@@ -858,7 +861,7 @@ window.NUMBERS = {
   <circle cx="128" cy="128" r="16" fill="url(#gradient)"/>
 </svg><span>Oyster</span></div>
   <div class="kicker">The ask</div>
-  <h2><span data-n="askMsek"></span> MSEK to prove that Oyster scales. The next round is for go-to-market.</h2>
+  <h2><span data-n="askMsek"></span> MSEK to prove that Oyster scales and to enter the US. The next round is for growth.</h2>
   <div class="grow">
     <div class="cols3" style="grid-template-columns: 1fr 1fr; align-items: stretch;">
       <div class="card"><div class="cl">Already proven</div>
@@ -869,10 +872,11 @@ window.NUMBERS = {
         </ul></div>
       <div class="card"><div class="cl acc">This round proves</div>
         <ul class="check open" style="margin:0;">
-          <li><b>Adding a manufacturer is repeatable</b>: Dell and Lenovo live</li>
+          <li><b>Adding a manufacturer is repeatable</b>: Dell, Lenovo</li>
           <li><b>Users pay and stay</b>: <span data-n="targetSpecialists"></span> paying, <span data-n="ordersPerWeek"></span> orders a week</li>
           <li><b>What a user costs to win</b>, measured</li>
           <li><b>Revenue per reseller grows</b> beyond per-order</li>
+          <li><b>The US is open</b>: first US resellers on Oyster</li>
         </ul></div>
     </div>
     <div class="card" style="margin-top:18px;"><div class="cl" style="display:flex;justify-content:space-between;align-items:baseline;"><span>Use of funds · <span data-n="runwayMonths"></span> months</span><span style="font-size:17px;letter-spacing:0;text-transform:none;color:var(--text);font-family:var(--mono);"><span data-n="askMsek"></span> MSEK · <span data-n="askMeur"></span> M EUR · <span data-n="askMusd"></span> M USD</span></div>
@@ -880,7 +884,8 @@ window.NUMBERS = {
         <div style="border-top-color:#B383C9"><b data-n="fundsSalaries"></b><span>Salaries: three founders and a solutions architect</span></div>
         <div style="border-top-color:#8ACEFE"><b data-n="fundsMapping"></b><span>AI and the machines that map manufacturers</span></div>
         <div style="border-top-color:#34d399"><b data-n="fundsMarketing"></b><span>Marketing, events and travel</span></div>
-        <div style="border-top-color:#fbbf24"><b data-n="fundsOverhead"></b><span>Accounting, legal, insurance and tools</span></div>
+        <div style="border-top-color:#fbbf24"><b data-n="fundsOverhead"></b><span>Office, accounting, legal, insurance and tools</span></div>
+        <div style="border-top-color:#f472b6"><b data-n="fundsUs"></b><span>US entry: company, legal, insurance and travel</span></div>
         <div style="border-top-color:#A1A1AA"><b data-n="fundsReserve"></b><span>Reserve</span></div>
       </div>
     </div>
